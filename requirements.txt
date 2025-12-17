@@ -1,0 +1,13 @@
+insightface>=0.7.3
+onnxruntime>=1.17.0
+opencv-python>=4.9.0
+Pillow>=10.0.0
+rawpy>=0.18.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+hdbscan>=0.8.33
+tqdm>=4.66.0
+piexif>=1.1.3
+# Optional fallback (heavy: requires cmake + dlib build); only install if needed
+# face_recognition>=1.3.0
+
